@@ -1,7 +1,7 @@
 # Honeypot SOC Lab: Azure VM with Microsoft Sentinel, Logic App, & Email Notification
 
 **Author:** Jean Carlo Celeste
-**Date:** [05/2026]
+**Date:** [04/2026]
 **Lab Duration:** 7 days
 **Platform:** Microsoft Azure
 
